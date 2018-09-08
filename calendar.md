@@ -3,7 +3,7 @@
 
 ## Weeks ##
 
-### Planned ###
+### Draft Plan ###
 
 * W1 - 10/9
   * Course presentation: goals, programme, evaluation, and resources.
