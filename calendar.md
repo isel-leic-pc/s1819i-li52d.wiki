@@ -30,48 +30,48 @@
   * Monitors in the .NET plaform: classes, methods, and semantics. Examples.
   * Specific notification with .NET monitors.
 
-* W5 
+* W5 - 8/10
   * Laboratories.
 
-* W6 
+* W6 - 15/10
   * The _memory model_ concept and concurrent memory access without locks.
   * The JVM memory model.
   * Volatile variables and atomic types.
   * _Lock-free_ algorithms and techniques: semaphore, stack, queue.
 
-* W7 - 
+* W7 - 22/10
   * _Lock-free_ algorithms and techniques: continuation.
   * The .NET memory model.
   * _Lock-free_ examples in .NET.
 
-* W8 - 
+* W8 - 29/10
   * Thread pools: motivation and examples.
   * Asynchronous programming: definition, and motivation.
   * The concept of asynchronous non-blocking IO.  
 
-* W9 -
+* W9 - 5/11
   * Asynchronous socket/file programming in the JVM using callbacks and NIO 
 
-* W10 
+* W10 - 12/11
   * The concept of future.
   * Task<T> and TaskCompletionSource<T>
   * The .NET ThreadPool
   * Asynchronous socket/file/HTTP programming in .NET using Task<T> and explicit continuations.
 
-* W11
+* W11 - 19/11
   * (cont) Asynchronous socket/file/HTTP programming in .NET using Task<T> and explicit continuations.
   * Async methods and the await operator.
   * Usage examples.
 
-* W12
+* W12 - 26/11
   * Asynchronous coordination and "asynchronizers"
 
-* W13
+* W13 - 3/12
   * (cont) Asynchronous coordination and "asynchronizers"
   * Paralelization of algorithms and the Task Parallel Library
 
-* W14
+* W14 - 10/12
   * Paralelization of algorithms and the Task Parallel Library
 
-* W15
+* W15 - 17/12
   * Laboratories
