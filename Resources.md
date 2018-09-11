@@ -1,5 +1,9 @@
 # Resources
 
+## Lecture Notes
+
+* Carlos Martins, "Sincronização com Monitores na CLI e na Infra-estrutura Java", 2009 (in Portuguese).
+
 ## Books
 
 * Brian Goetz et. al, ["Java Concurrency in Practice"](http://jcip.net), Addison-Wesley, 2006.
