@@ -17,7 +17,7 @@
     * Hoare semantics - [Monitors: an operating system structuring concept](https://dl.acm.org/citation.cfm?id=361161)
     * Lampson and Redell semantics - [Experience with processes and monitors in Mesa](https://dl.acm.org/citation.cfm?id=358824)
   * Implicit monitors and explicit monitors in the JVM: interfaces, classes, methods, and semantics.
-  * Implementation of a semaphore using monitors: base version, support for timeouts, support for interruptions, atomic acquire of multiple units, FIFO acquire ordering 
+  * Implementation of a semaphore using monitors: base version, support for timeouts, support for interruptions, atomic acquire of multiple units, FIFO acquire ordering.
   
 * W3 - 24/9  
   * Optimizing the semaphore implementation with multiple monitor conditions - _specific notification_ technique.
