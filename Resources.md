@@ -2,7 +2,7 @@
 
 ## Lecture Notes
 
-* Carlos Martins, "Sincronização com Monitores na CLI e na Infra-estrutura Java", 2009 (in Portuguese).
+* Carlos Martins, "Sincronização com Monitores na CLI e na Infra-estrutura Java", 2009 (in Portuguese). Available in Moodle.
 
 ## Books
 
