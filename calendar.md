@@ -12,15 +12,17 @@
 
 * W2 - 17/9
   * Data synchronization and mutual exclusion.
-  * Control synchronization and the concept of synchronizers.
+  * Control synchronization and the concept of synchronizers.  
+  * Implicit monitors in the JVM.
+  * Implementation of a semaphore using monitors: base version, support for timeouts, support for interruptions, atomic acquire of multiple units.
+  
+* W3 - 24/9
   * The *monitor* concept as a building block to create synchronizers.
     * Hoare semantics - [Monitors: an operating system structuring concept](https://dl.acm.org/citation.cfm?id=361161)
-    * Lampson and Redell semantics - [Experience with processes and monitors in Mesa](https://dl.acm.org/citation.cfm?id=358824)
-  * Implicit monitors and explicit monitors in the JVM: interfaces, classes, methods, and semantics.
-  * Implementation of a semaphore using monitors: base version, support for timeouts, support for interruptions, atomic acquire of multiple units, FIFO acquire ordering.
-  
-* W3 - 24/9  
-  * Optimizing the semaphore implementation with multiple monitor conditions - _specific notification_ technique.
+    * Lampson and Redell semantics - [Experience with processes and monitors in Mesa](https://dl.acm.org/citation.cfm?id=358824)  
+  * Explicit monitors in the JVM and the concept of condition variable. 
+  * Implementation of a semaphore with N-ary operations and a FIFO scheduling policy. 
+  * Optimising the semaphore implementation with multiple monitor conditions - _specific notification_ technique.
   * The _delegation of execution_ technique.
   * Implementation of a _manual reset event_ synchronizer using the _delegation of execution_ technique.
   * Implementation of a _reader-writers lock_ using a fair scheduling policy and delegation of execution
