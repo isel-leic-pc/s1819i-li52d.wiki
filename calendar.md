@@ -25,9 +25,9 @@
   * Optimising the semaphore implementation with multiple monitor conditions - _specific notification_ technique.
   * The _delegation of execution_ technique.
   * Implementation of a _manual reset event_ synchronizer using the _delegation of execution_ technique.
-  * Implementation of a _reader-writers lock_ using a fair scheduling policy and delegation of execution
-
+  
 * W4 - 1/10
+  * Implementation of a _reader-writers lock_ using a fair scheduling policy and delegation of execution
   * More examples using _delegation of execution_.
   * Monitors in the .NET plaform: classes, methods, and semantics. Examples.
   * Specific notification with .NET monitors.
