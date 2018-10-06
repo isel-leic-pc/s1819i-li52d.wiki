@@ -28,11 +28,11 @@
   
 * W4 - 1/10
   * Implementation of a _reader-writers lock_ using a fair scheduling policy and delegation of execution
-  * More examples using _delegation of execution_.
-  * Monitors in the .NET plaform: classes, methods, and semantics. Examples.
-  * Specific notification with .NET monitors.
+  * More examples using _delegation of execution_. 
 
 * W5 - 8/10
+  * Monitors in the .NET plaform: classes, methods, and semantics. Examples.
+  * Specific notification with .NET monitors.
   * Laboratories.
 
 * W6 - 15/10
