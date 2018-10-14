@@ -30,12 +30,12 @@ See [Moodle](https://1819.moodle.isel.pt/course/view.php?id=3824) for each class
   * Implementation of a _reader-writers lock_ using a fair scheduling policy and delegation of execution
   * More examples using _delegation of execution_. 
 
-### Draft Plan ###
-
 * W5 - 8/10
   * Monitors in the .NET plaform: classes, methods, and semantics. Examples.
   * Specific notification with .NET monitors.
   * Laboratories.
+
+### Draft Plan ###
 
 * W6 - 15/10
   * The _memory model_ concept and concurrent memory access without locks.
