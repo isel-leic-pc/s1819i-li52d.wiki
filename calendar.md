@@ -1,6 +1,3 @@
-## Important dates ##
-
-
 ## Weeks ##
 
 See [Moodle](https://1819.moodle.isel.pt/course/view.php?id=3824) for each class summary.
@@ -33,49 +30,47 @@ See [Moodle](https://1819.moodle.isel.pt/course/view.php?id=3824) for each class
 * W5 - 8/10
   * Monitors in the .NET plaform: classes, methods, and semantics. Examples.
   * Specific notification with .NET monitors.
-  * Laboratories.
-
-### Draft Plan ###
 
 * W6 - 15/10
   * The _memory model_ concept and concurrent memory access without locks.
   * The JVM memory model.
   * Volatile variables and atomic types.
-  * _Lock-free_ algorithms and techniques: semaphore, stack, queue.
 
 * W7 - 22/10
-  * _Lock-free_ algorithms and techniques: continuation.
-  * The .NET memory model.
-  * _Lock-free_ examples in .NET.
+  * _Lock-free_ algorithms and techniques: stack, queue.  
 
 * W8 - 29/10
+  * The .NET memory model  
+  * Synchronizer optimization using lock free techniques.  
+
+### Draft Plan ###
+
+* W9 - 5/11
   * Thread pools: motivation and examples.
   * Asynchronous programming: definition, and motivation.
   * The concept of asynchronous non-blocking IO.  
-
-* W9 - 5/11
-  * Asynchronous socket/file programming in the JVM using callbacks and NIO 
+  * Asynchronous socket/file programming in the JVM using callbacks and NIO.
 
 * W10 - 12/11
+  * Absence.
+
+* W11 - 19/11
+  * Asynchronous socket/file programming in the JVM using callbacks and NIO: continuation.
   * The concept of future.
   * Task<T> and TaskCompletionSource<T>
   * The .NET ThreadPool
-  * Asynchronous socket/file/HTTP programming in .NET using Task<T> and explicit continuations.
-
-* W11 - 19/11
-  * (cont) Asynchronous socket/file/HTTP programming in .NET using Task<T> and explicit continuations.
-  * Async methods and the await operator.
-  * Usage examples.
+  * Asynchronous socket/file/HTTP programming in .NET using Task<T> and explicit continuations.  
 
 * W12 - 26/11
-  * Asynchronous coordination and "asynchronizers"
+  * Async methods and the await operator.
+  * Usage examples.  
 
 * W13 - 3/12
-  * (cont) Asynchronous coordination and "asynchronizers"
-  * Paralelization of algorithms and the Task Parallel Library
+  * Asynchronous coordination and "asynchronizers"  
 
 * W14 - 10/12
+  * Absence on 12/12/2018
   * Paralelization of algorithms and the Task Parallel Library
 
 * W15 - 17/12
-  * Laboratories
+  * Paralelization of algorithms and the Task Parallel Library
